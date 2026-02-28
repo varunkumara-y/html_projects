@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apple Music</title>
+    <style>
+        nav{
+            height: 75px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: gold;
+        }
+        #container{
+            height:88vh;
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+            background-color:cornsilk;
+        }
+
+        #container img{
+            height: 250px;
+            width: 250px;
+            box-shadow:10px 10px 50px gray;
+             border-radius: 14px;
+        }
+        #child1,#child2{
+            height: 250px;
+            width: 250px;
+        }
+        #logo,#menu{
+            height: 55px;
+            width: 400px;
+        }
+        #logo img{
+            height:60px;
+            width: 200px;
+        }
+        #menu{
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+        #menu a{
+            text-decoration: none;
+            color: black;
+        }
+        #menu>a:hover{
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div id="logo">
+            <img src="https://1000logos.net/wp-content/uploads/2023/01/Apple-Music-Logo.png" title="official logo">
+        </div>
+        <div id="menu">
+            <a href="#home">HOME</a>
+            <a href="about">ABOUT</a>
+            <a href="contact">CONTACT</a>
+            <a href="profile">PROFILE</a>
+        </div>
+    </nav>
+    <div id="container">
+        <div id="child1">
+            <img src="https://png.pngtree.com/png-vector/20230728/ourmid/pngtree-dj-headphone-clipart-vector-png-image_6862080.png" alt="headphone">
+        </div>
+        <div id="child2">
+            <img src="https://png.pngtree.com/png-clipart/20230914/original/pngtree-dj-headphone-vector-png-image_11244678.png" alt="headphone">
+        </div>
+        <!-- <div id="child3" style="">
+            <img src="https://png.pngtree.com/png-vector/20220615/ourmid/pngtree-music-buttons-and-player-free-vector-png-png-image_5089762.png" alt="play or puase">
+        </div> -->
+    </div>
+    <script>
+        let a;
+        console.log(a);
+    </script>
+</body>
+</html>
